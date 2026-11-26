@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: chengmai-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/chengmai
+    username: haoli
+    password: ""
+    driver-class-name: org.postgresql.Driver
+  jackson:
+    time-zone: Asia/Shanghai
+
+# JWT 配置（演示用，生产请改用环境变量注入）
+jwt:
+  secret: "chengmai-city-pulse-smart-pivot-secret-key-please-change-2026"
+  expiration-ms: 86400000   # 24 小时
